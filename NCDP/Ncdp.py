@@ -13,7 +13,7 @@ st.set_page_config(
     page_icon="🍬",
     layout="wide",
     initial_sidebar_state="expanded",
-    BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+    BASE_DIR = os.path.dirname(os.path.abspath(__file__)),
     DATA_FILE = os.path.join(
     BASE_DIR,
     "Nassau_Candy_Processed.csv"
