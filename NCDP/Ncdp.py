@@ -438,7 +438,7 @@ st.markdown(
 
 try:
 
-    data = pd.read_csv(DATA_PATH)
+    data = pd.read_csv(DATA_FILE)
 
 except FileNotFoundError:
 
