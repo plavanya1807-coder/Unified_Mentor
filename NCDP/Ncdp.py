@@ -14,6 +14,20 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded"
 )
+# Project folder
+BASE_DIR = Path(__file__).resolve().parent
+
+# CSV file location
+DATA_FILE = BASE_DIR / "Nassau_Candy_Processed.csv"
+
+# Check CSV file
+if not DATA_FILE.is_file():
+    st.error("Nassau_Candy_Processed.csv was not found.")
+    st.write("Expected location:", str(DATA_FILE))
+    st.stop()
+
+# Load dataset
+data = pd.read_csv(DATA_FILE)
 # ============================================================
 # PATHS
 # ============================================================
