@@ -27,10 +27,7 @@ st.set_page_config(
 # Define the project folder and CSV file location
 BASE_DIR = os.path.dirname(os.path.abspath(__file__)),
 
-DATA_FILE = os.path.join(
-    BASE_DIR,
-    "Nassau_Candy_Processed.csv"
-)
+DATA_FILE = os.path.join(BASE_DIR,"Nassau_Candy_Processed.csv")
 
 # Check whether the CSV file exists
 if not os.path.exists(DATA_FILE):
