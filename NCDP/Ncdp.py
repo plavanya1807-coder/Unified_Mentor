@@ -14,7 +14,18 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded"
 )
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
+DATA_FILE = os.path.join(
+    BASE_DIR,
+    "Nassau_Candy_Processed.csv"
+)
+
+if not os.path.exists(DATA_FILE):
+    st.error("Nassau_Candy_Processed.csv was not found.")
+    st.stop()
+
+df = pd.read_csv(DATA_FILE)
 
 # ============================================================
 # PATHS
