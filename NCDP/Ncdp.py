@@ -13,18 +13,31 @@ st.set_page_config(
     page_icon="🍬",
     layout="wide",
     initial_sidebar_state="expanded",
-    BASE_DIR = os.path.dirname(os.path.abspath(__file__)),
-    DATA_FILE = os.path.join(
+   
+)
+
+st.set_page_config(
+    page_title="Nassau Candy Distributor",
+    page_icon="🍬",
+    layout="wide",
+    initial_sidebar_state="expanded"
+)
+
+# Define the project folder and CSV file location
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+DATA_FILE = os.path.join(
     BASE_DIR,
     "Nassau_Candy_Processed.csv"
 )
 
+# Check whether the CSV file exists
 if not os.path.exists(DATA_FILE):
     st.error("Nassau_Candy_Processed.csv was not found.")
     st.stop()
 
+# Load the dataset
 df = pd.read_csv(DATA_FILE)
-)
 
 
 # ============================================================
