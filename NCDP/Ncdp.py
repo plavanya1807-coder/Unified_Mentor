@@ -40,9 +40,7 @@ data = pd.read_csv(DATA_FILE)
 # PATHS
 # ============================================================
 
-DATA_PATH = Path(
-    r"D:\Unified mentor\Nassau Candy Distributor Project\02_Streamlit_Dashboard\Nassau_Candy_Processed.csv"
-)
+
 
 ASSET_FOLDER = BASE_DIR
 
