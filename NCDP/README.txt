@@ -6,11 +6,3 @@ The README should briefly explain:
 •	How to run the Streamlit dashboard 
 •	Location of the processed CSV 
 •	Description of the major dashboard modules 
-streamlit
-pandas
-numpy
-plotly
-matplotlib
-scikit-learn
-openpyxl
-
