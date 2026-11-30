@@ -18,19 +18,6 @@ st.set_page_config(
 )
 
 
-
-
-import os
-import pandas as pd
-import streamlit as st
-
-st.set_page_config(
-    page_title="Nassau Candy Distributor",
-    page_icon="🍬",
-    layout="wide",
-    initial_sidebar_state="expanded"
-)
-
 # Define the project folder and CSV file location
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
