@@ -24,7 +24,7 @@ st.set_page_config(
 )
 
 # Define the project folder and CSV file location
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(os.path.abspath(__file__)),
 
 DATA_FILE = os.path.join(
     BASE_DIR,
