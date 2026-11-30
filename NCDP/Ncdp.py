@@ -12,7 +12,7 @@ st.set_page_config(
     page_title="Nassau Candy Distributor",
     page_icon="🍬",
     layout="wide",
-    initial_sidebar_state="expanded"
+    initial_sidebar_state="expanded",
     BASE_DIR = os.path.dirname(os.path.abspath(__file__))
     DATA_FILE = os.path.join(
     BASE_DIR,
