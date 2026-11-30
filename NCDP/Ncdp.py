@@ -18,22 +18,21 @@ st.set_page_config(
 )
 
 
-# Define the project folder and CSV file location
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+# Project folder
+BASE_DIR = Path(__file__).resolve().parent
 
-DATA_FILE = os.path.join(
-    BASE_DIR,
-    "Nassau_Candy_Processed.csv"
-)
+# CSV file location
+DATA_FILE = BASE_DIR / "Nassau_Candy_Processed.csv"
 
-# Check whether the file exists
-if not os.path.exists(DATA_FILE):
+# Check CSV file
+if not DATA_FILE.is_file():
     st.error("Nassau_Candy_Processed.csv was not found.")
-    st.write("Expected location:", DATA_FILE)
+    st.write("Expected location:", str(DATA_FILE))
     st.stop()
 
 # Load dataset
 data = pd.read_csv(DATA_FILE)
+
 
 
 
